@@ -1,0 +1,85 @@
+
+Study-Notes/Git/Git.md  X 2  ! 2  · 0
+  L185  X [命令] git commit 和 -m 之间少了空格，命令会执行失败 → 建议写成 git commit -m "说明"
+  L477  ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L519  ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L523  X [命令] --stat 中间不能有空格 → 建议写成 --stat
+
+Study-Notes/Git/Git问题记录.md  OK 没有发现问题
+
+Study-Notes/Linux/Fd-find插件使用.md  X 0  ! 3  · 0
+  L17   ! [命令] fd-find 在 Ubuntu/Debian 下的命令名是 fdfind → 建议写成 fdfind
+  L25   ! [命令] fd-find 在 Ubuntu/Debian 下的命令名是 fdfind → 建议写成 fdfind
+  L27   ! [命令] fd-find 在 Ubuntu/Debian 下的命令名是 fdfind → 建议写成 fdfind
+
+Study-Notes/Linux/Linux.md  X 18  ! 7  · 0
+  L53   X [错字] Linux 拼写（建议：Linux）
+  L77   X [错字] Linux 拼写（建议：Linux）
+  L86   X [错字] Linux 拼写（建议：Linux）
+  L137  X [错字] Linux 拼写（建议：Linux）
+  L143  X [错字] Linux 拼写（建议：Linux）
+  L318  ! [标题层级] 从 3 级直接跳到 5 级，中间少了一级
+  L337  X [错字] “无力内存”应为“物理内存”（建议：物理内存）
+  L341  ! [标题层级] 从 1 级直接跳到 3 级，中间少了一级
+  L449  X [命令] ctrl 拼写错误 → 建议写成 ctrl
+  L455  X [错字] Linux 拼写（建议：Linux）
+  L510  X [命令] 创建链接用的是 ln，不是 ls → 建议写成 ln -sfn 源 链接名
+  L522  X [错字] 应为“重命名”（建议：mv 重命名）
+  L595  ! [命令] PageUp / PageDown 的写法 → 建议写成 pageup / pagedown
+  L1147 X [错字] “大小字母”应为“大写字母”（建议：所有大写字母）
+  L1348 ! [命令] PageUp / PageDown 的写法 → 建议写成 pageup / pagedown
+  L1656 ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L1766 X [命令] 挂载选项是 nofail（不是 nafail） → 建议写成 nofail
+  L1772 X [命令] 挂载选项是 user（不是 uuser） → 建议写成 user
+  L1838 X [错字] Linux 拼写（建议：Linux）
+  L1847 X [命令] 命令名是 arp-scan → 建议写成 arp-scan
+  L1851 X [命令] 命令名是 arp-scan → 建议写成 arp-scan
+  L1869 ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L2008 ! [标题层级] 从 1 级直接跳到 3 级，中间少了一级
+  L2116 X [命令] loacl 拼写错误 → 建议写成 /usr/local/
+  L2178 X [命令] niri 配置块是 binds → 建议写成 binds { ... }
+
+Study-Notes/Linux/Linux下用到的快捷键/Chrome快捷键.md  X 2  ! 0  · 0
+  L31   X [错字] “关进次”应为“关键词”（建议：关键词）
+  L52   X [命令] shift 拼写错误 → 建议写成 shift
+
+Study-Notes/Linux/Linux下用到的快捷键/NIRI快捷键.md  X 3  ! 0  · 0
+  L23   X [命令] home 拼写错误 → 建议写成 home
+  L50   X [错字] 多了一个 i（建议：在浮动）
+  L51   X [错字] “于”应为“与”（建议：浮动与平铺）
+
+Study-Notes/Linux/Linux下用到的快捷键/网易云快捷键.md  X 1  ! 0  · 0
+  L4    X [错字] “暂定”应为“暂停”（建议：播放暂停）
+
+Study-Notes/Linux/Linux问题记录.md  OK 没有发现问题
+
+Study-Notes/Linux/文件传输类命令.md  OK 没有发现问题
+
+Study-Notes/MarkDown语法/MarkDown语法学习.md  X 1  ! 6  · 0
+  L73   ! [错字] GitHub 警告块写法是 WARNING（建议：[!WARNING]）
+  L182  ! [协议] 外链缺少协议前缀，会被当成相对路径：www.baidu.com → https://www.baidu.com
+  L198  ! [协议] 外链缺少协议前缀，会被当成相对路径：baidu.com → https://baidu.com
+  L200  ! [协议] 外链缺少协议前缀，会被当成相对路径：baidu.com → https://baidu.com
+  L202  X [命令] 域名拼写错误：baiudu 应为 baidu → 建议写成 baidu
+  L202  ! [协议] 外链缺少协议前缀，会被当成相对路径：baiudu.com → https://baiudu.com
+  L273  ! [标题层级] 从 1 级直接跳到 3 级，中间少了一级
+
+Study-Notes/README.md  OK 没有发现问题
+
+Study-Notes/配电自动化D5000学习.md  X 4  ! 8  · 0
+  L52   ! [错字] “节电表”应为“节点表”（建议：节点表）
+  L102  ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L103  X [口令] 这里像是明文口令：密码R0ck9 —— 建议改成“见密码本”或直接删掉
+  L121  ! [错字] 规约里是“部颁”（97 部颁规约）（建议：部颁）
+  L130  ! [错字] “设计到”应为“涉及到”（建议：涉及到）
+  L136  X [口令] 这里像是明文口令：密码R0ck9 —— 建议改成“见密码本”或直接删掉
+  L143  ! [错字] “设计到”应为“涉及到”（建议：涉及到）
+  L193  X [口令] 这一行像是明文口令：R0ck9 —— 建议改成“见密码本”或直接删掉
+  L234  ! [错字] 应为“遥控预置”（建议：遥控预置失败）
+  L238  X [命令] 命令用了全角字符，复制到终端会报错 → 建议写成 ntpdate -u alsdfes1
+  L311  ! [全角] 命令行里有全角字符「（」：如果是占位符请用尖括号写清楚，否则复制到终端会报错
+  L313  ! [全角] 命令行里有全角字符「（」：如果是占位符请用尖括号写清楚，否则复制到终端会报错
+
+============================================================
+检查文件：12 个    错误 31    警告 26    提示 0
+建议先修错误项，尤其是命令拼写和失效的图片/链接。

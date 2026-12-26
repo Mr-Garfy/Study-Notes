@@ -1,0 +1,35 @@
+工作区: D:\Study-notes
+工具目录: DshExclusive/DSHCode
+
+一、脚本登记检查(8 个脚本)
+  ✓ backup.py
+  ✓ compare_backup.py
+  ✓ draft.py
+  ✓ git_sync.py
+  ✓ habit_scan.py
+  ✓ notes_check.py
+  ✓ selfcheck.py
+  ✓ show_line.py
+
+二、记忆文件阅读顺序检查(8 个文件)
+  ✓ 01-协作规则.md
+  ✓ 02-工作区与文件清单.md
+  ✓ 03-会话日志.md
+  ✓ 04-当前进度与待办.md
+  ✓ 05-环境与已知问题.md
+  ✓ 06-待确认问题.md
+  ✓ 07-对话上下文.md
+  ✓ 08-迁移说明.md
+
+三、过时说法检查
+  ✓ 没有发现过时说法
+
+四、临时文件检查
+  ✓ 没有残留的临时文件
+
+五、Bak 与 git 检查
+  ✓ .gitignore 已忽略 Bak/
+  ✓ Bak/ 已完全不在版本控制里
+
+============================================================
+自查结果: 全部通过, 可以推送

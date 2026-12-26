@@ -1,0 +1,18 @@
+[compile exit=0]
+����ļ���12 ��    ���� 31    ���� 26    ��ʾ 0
+�������޴��������������ƴд��ʧЧ��ͼƬ/���ӡ�
+��д�룺DshExclusive/DSHUserMemory/֤��-���ͳ��.txt
+--- 最终结构 ---
+DIR  .git
+DIR  Bak
+DIR  DshExclusive
+DIR  Linux
+DIR  media
+  DIR  DshExclusive\DSHCode
+  DIR  DshExclusive\DSHMemory
+  DIR  DshExclusive\DSHUserMemory
+    backup.py
+    draft.py
+    habit_scan.py
+    notes_check.py
+    show_line.py

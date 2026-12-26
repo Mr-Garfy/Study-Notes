@@ -1,0 +1,16 @@
+{
+  "配电自动化D5000学习-2026.11.8-12.23.draft.md": {
+    "source": "Study-Notes/配电自动化D5000学习.md",
+    "source_sha256": "6a610d1347267d8acb77d54791a183aa5cfde3e0ed4bee7336bebd304e36230d",
+    "created": "2026-11-08T12:23:47",
+    "applied": true,
+    "applied_at": "2026-11-08T12:28:20"
+  },
+  "Linux问题记录-2026.11.8-12.23.draft.md": {
+    "source": "Study-Notes/Linux/Linux问题记录.md",
+    "source_sha256": "b29b48270c6419f12f506dc90884dba0f3a89bd709b8bb58e056e7c97ed13bcc",
+    "created": "2026-11-08T12:23:47",
+    "applied": true,
+    "applied_at": "2026-11-08T12:28:20"
+  }
+}

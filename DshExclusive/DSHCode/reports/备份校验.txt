@@ -1,0 +1,37 @@
+[compile exit=0]
+�����ļ��У�Bak\2026.11.8;11.14
+�ȶ��ļ���16 ��
+������������������ݺ�Դ�ļ�һ��
+[verify exit=0]
+--- 备份文件夹 ---
+Bak\2026.11.8;11.14\.gitignore
+Bak\2026.11.8;11.14\Git.md
+Bak\2026.11.8;11.14\Git问题记录.md
+Bak\2026.11.8;11.14\MarkDown语法学习.md
+Bak\2026.11.8;11.14\README.md
+Bak\2026.11.8;11.14\_备份清单.txt
+Bak\2026.11.8;11.14\配电自动化D5000学习.md
+Bak\2026.11.8;11.14\Linux\Fd-find插件使用.md
+Bak\2026.11.8;11.14\Linux\Linux.md
+Bak\2026.11.8;11.14\Linux\Linux问题记录.md
+Bak\2026.11.8;11.14\Linux\文件传输类命令.md
+Bak\2026.11.8;11.14\Linux\Linux下用到的快捷键\Chrome快捷键.md
+Bak\2026.11.8;11.14\Linux\Linux下用到的快捷键\NIRI快捷键.md
+Bak\2026.11.8;11.14\Linux\Linux下用到的快捷键\网易云快捷键.md
+Bak\2026.11.8;11.14\Linux\media\fd-find插件使用\image-20260923150824430.png
+Bak\2026.11.8;11.14\media\Git\微信图片_20260927111502_12_46.jpg
+Bak\2026.11.8;11.14\media\MarkDown语法学习\捕获.PNG
+--- DSHCode ---
+DSHCode\README.md
+DSHCode\acl-reports\acl-report-32634927841449b7980bbf0ebb48a219.jsonl
+DSHCode\drafts\drafts.json
+DSHCode\reports\2026.11.8-全部提示.txt
+DSHCode\reports\2026.11.8-只看错误.txt
+DSHCode\reports\2026.11.8-笔记体检.txt
+DSHCode\reports\2026.11.8-笔记审阅建议.md
+DSHCode\reports\diff-demo.txt
+DSHCode\scripts\backup.py
+DSHCode\scripts\draft.py
+DSHCode\scripts\notes_check.py
+DSHCode\scripts\show_line.py
+DSHCode\scripts\__pycache__\backup.cpython-312.pyc

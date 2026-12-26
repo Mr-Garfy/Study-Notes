@@ -1,0 +1,176 @@
+源文件：Bak/2026.11.8;12.28/Study-Notes/Linux/Linux.md  （2184 行）
+草稿  ：Study-Notes/Linux/Linux.md  （2330 行）
+统计  ：+146 行  -0 行  未改动 2184 行  4 处改动块
+
+改动位置：
+  [新增] 原文件第 2118 行之后 → 草稿第 2119 行
+  [新增] 原文件第 2182 行之后 → 草稿第 2184 行
+  [新增] 原文件第 2183 行之后 → 草稿第 2186 行
+  [新增] 原文件第 2184 行之后 → 草稿第 2188-2330 行
+
+--- a/Bak/2026.11.8;12.28/Study-Notes/Linux/Linux.md
++++ b/Study-Notes/Linux/Linux.md
+@@ -2115,8 +2115,9 @@
+ # 创建软连接实现全局命令
+ sudo ln -s 可执行文件目录 /usr/loacl/bin/应用名
+ # 刷新数据库
+ update-desktop-database ~/.local/share/applications
++# 如果还要在应用列表里看到或alt+f2能搜索到需要在~/.local/share/applications目录下创建desktop文件
+ ```
+ 
+ #### AppImage
+ 
+@@ -2179,6 +2180,151 @@
+ 5. 如果是终端程序可不加`sleep 5 &&`
+ 6. 使用`niri msg action load-config-file`重载niri配置
+ 7. 注销测试
+ 
+-
+-
++# desktop桌面快捷方式
++
++**注意:**这个与软连接不同,不能在命令行直接运行,在授予可执行权限之后就可以在桌面直接点击启动对应应用了
++
++**说明:**只有在有桌面环境的`Linux`系统才需要创建此快捷方式,此快捷方式可以让`Linux`的应用列表找到,也可以使`alt+f2`运行命令对话框来搜索到指定应用
++
++## 参数配置
++
++### 基础必备参数
++
++#### [Desktop Entry]文件头
++
++**作用:**desktop的固定开头,告诉`Linux`这是要给桌面快捷方式文件;必须写在第一行,不能有任何空格或缩进
++
++#### Type(指定文件的类型)
++
++| 参数        | 含义     |
++| ----------- | -------- |
++| Application | 应用程序 |
++| Link        | 网页链接 |
++| Directory   | 目录     |
++
++#### Name(应用名称)
++
++**语法:**显示在应用菜单,任务栏以及Fuzzel(alt+f2)搜索框里的名字
++
++**注意:**可以为中文,并且不需要加引号
++
++#### Exec(执行命令)
++
++**作用:**点击图标实际执行的命令,必须为应用的绝对路径
++
++**语法:**`Exec=应用的绝对路径`
++
++#### Icon(应用显示的图标)
++
++**语法:**`Icon=图标的绝对路径`
++
++#### Terminal(是否使用终端)
++
++**作用:**决定点击图标时,要不要弹出要给黑色的命令行窗口.如果是图形界面应用需要写`Terminal=false`;如果是命令行脚本就写`Terminal=true`,不然看不到脚本的输出
++
++#### 极简模板示例
++
++```
++[Desktop Entry]
++Type=Application
++Name=应用名称
++Exec=/绝对路径/可执行文件
++Icon=/绝对路径/图标.png
++Terminal=false
++```
++
++#### 其他必看事项
++
++1. 要保存到`~/.local/share/applications/`目录下才能被应用菜单,fuzzel识别搜索
++2. 保存后要执行`update-desktop-database ~/.local/share/applications/`来刷新缓存
++
++### 扩展参数
++
++#### Categories(分类)-必须使用Freedesktop标准分类
++
++**作用:**用于归类到官方菜单内,不配置的话默认归类到`其他`或`未知`
++
++| 值          | 含义     |
++| ----------- | -------- |
++| AudioVideo  | 音视频   |
++| Audio       | 音频     |
++| Video       | 视频     |
++| Development | 开发工具 |
++| Education   | 教育     |
++| Game        | 游戏     |
++| Graphics    | 图形图像 |
++| Network     | 网络     |
++| Office      | 办公     |
++| Science     | 科学     |
++| Settings    | 系统设置 |
++| System      | 系统工具 |
++| Utility     | 使用工具 |
++
++##### 附加分类(可多选,用分号隔开)
++
++| 值               | 含义         |
++| ---------------- | ------------ |
++| Player           | 媒体播放器   |
++| Editor           | 编辑器       |
++| TerminalEmulator | 终端模拟器   |
++| FileManager      | 文件管理器   |
++| WebBrowser       | 网页浏览器   |
++| Email            | 邮件客户端   |
++| Chat             | 即时通讯     |
++| InstantMessaging | 即时通讯     |
++| TextEditor       | 文本编辑器   |
++| IDE              | 集成开发环境 |
++| Calculator       | 计算器       |
++
++#### Name\[zh_CN](中文化名称)
++
++**作用:**系统为中文时,显示此名称,防止乱码
++
++**语法:**`Name[zh_CN]=中文名`
++
++#### Comment(鼠标悬停时的提示语)
++
++**语法:**`Comment=描述文本`
++
++#### Comment\[zh_CN](中文化描述)
++
++**语法:**`Comment[zh_CN]=中文描述`
++
++#### GenericName(副标题)
++
++**语法:**`GenericName=名称`
++
++#### keywords(搜索关键词)
++
++**作用:**配合Fuzzel启动器,输入相关关键词即可显示对应的应用.
++
++**语法:**`keywords=关键词1;关键词2;..`
++
++#### Path(指定工作目录)
++
++**作用:**启动程序前先`cd`进对应目录,防止程序启动后找不到相对路径的文件
++
++**语法:**`Path=绝对路径`
++
++#### TryExec(检测程序是否存在)
++
++**作用:**启动程序前先去看程序还在不在,例如程序在U盘里运行,或被卸载了,菜单里的图标直接隐身
++
++**语法:**`TryExec=应用绝对路径`
++
++#### StartupNotify(启动时鼠标是否出现加载动画)
++
++**语法:**`StartupNotify=false/true`
++
++#### PrefersNonDefaultGPU(启动时是否使用独显)
++
++**作用:**该参数为双显卡电脑专属,用于应用启动时是否指定其使用独显直连
++
++**语法:**`PrefersNonDefaultGPU=false/true`
++
++#### Nodisplay(是否隐藏此图标)
++
++#### Hidden(屏蔽系统自带图标)
++
++**作用:**当你在用户目录写了一个和系统同名并且同路径的`.desktop`并将此属性设为`true`,系统的那个图标就会消失

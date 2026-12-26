@@ -1,0 +1,41 @@
+[语法检查 exit=0]
+�����ɲݸ壺DSHCode/drafts/sample-2026.11.8-11.20.draft.md
+Դ�ļ���DSHCode/test/sample.md��δ�Ķ���
+
+����ݸ�󿴲��죺
+  python DSHCode/scripts/draft.py diff DSHCode/test/sample.md DSHCode/drafts/sample-2026.11.8-11.20.draft.md
+Դ�ļ���DSHCode/test/sample.md  ��11 �У�
+�ݸ�  ��DSHCode/drafts/sample-2026.11.8-11.20.draft.md  ��12 �У�
+ͳ��  ��+1 ��  -0 ��  δ�Ķ� 11 ��  1 ���Ķ���
+
+�Ķ�λ�ã�
+  [����] ԭ�ļ��� 11 ��֮�� �� �ݸ�� 12 ��
+
+--- a/DSHCode/test/sample.md
++++ b/DSHCode/drafts/sample-2026.11.8-11.20.draft.md
+@@ -9,3 +9,4 @@
+ ### 2. ����취
+ 
+ ִ����������:`git config --global core.quotepath false`
++- ����һ�У����ԸĶ�λ����ʾ��
+����д��Ĳ��죺
+
+Դ�ļ���DSHCode/test/sample.md  ��11 �У�
+�ݸ�  ��DSHCode/drafts/sample-2026.11.8-11.20.draft.md  ��12 �У�
+ͳ��  ��+1 ��  -0 ��  δ�Ķ� 11 ��  1 ���Ķ���
+
+�Ķ�λ�ã�
+  [����] ԭ�ļ��� 11 ��֮�� �� �ݸ�� 12 ��
+
+--- a/DSHCode/test/sample.md
++++ b/DSHCode/drafts/sample-2026.11.8-11.20.draft.md
+@@ -9,3 +9,4 @@
+ ### 2. ����취
+ 
+ ִ����������:`git config --global core.quotepath false`
++- ����һ�У����ԸĶ�λ����ʾ��
+
+��д�룺DSHCode/test/sample.md
+д��ǰ�ĸ�����DSHCode/backups/2026.11.8-11.20/sample.md
+���������������ݸ�����ԭ��
+[apply exit=0]

@@ -1,0 +1,18 @@
+源文件：Study-Notes/Linux/Linux问题记录.md  （86 行）
+草稿  ：DshExclusive/DSHCode/drafts/Linux问题记录-2026.11.8-12.23.draft.md  （86 行）
+统计  ：+1 行  -1 行  未改动 85 行  1 处改动块
+
+改动位置：
+  [改写] 原文件第 47 行 → 草稿第 47 行
+
+--- a/Study-Notes/Linux/Linux问题记录.md
++++ b/DshExclusive/DSHCode/drafts/Linux问题记录-2026.11.8-12.23.draft.md
+@@ -44,7 +44,7 @@
+ 
+ ## 4.1 修正环境变量(解决阶段一)
+ 
+-在`~/.config/niri/config.kdl`文件的bind{}外面添加环境变量
++在`~/.config/niri/config.kdl`的`binds { }`块外面(顶层)写环境变量即可, 实测生效
+ 
+ - `QT_IM_MODULE=fcitx`
+ - `GTK_IM_MODULE=fcitx`

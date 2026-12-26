@@ -1,0 +1,52 @@
+
+Git.md  X 2  ! 0  · 0
+  L185  X [命令] git commit 和 -m 之间少了空格，命令会执行失败 → 建议写成 git commit -m "说明"
+  L523  X [命令] --stat 中间不能有空格 → 建议写成 --stat
+
+Git问题记录.md  OK 没有发现问题
+
+Linux/Fd-find插件使用.md  OK 没有发现问题
+
+Linux/Linux.md  X 15  ! 0  · 0
+  L53   X [错字] Linux 拼写（建议：Linux）
+  L77   X [错字] Linux 拼写（建议：Linux）
+  L86   X [错字] Linux 拼写（建议：Linux）
+  L137  X [错字] Linux 拼写（建议：Linux）
+  L143  X [错字] Linux 拼写（建议：Linux）
+  L337  X [错字] “无力内存”应为“物理内存”（建议：物理内存）
+  L455  X [错字] Linux 拼写（建议：Linux）
+  L510  X [命令] 创建链接用的是 ln，不是 ls → 建议写成 ln -sfn 源 链接名
+  L1766 X [命令] 挂载选项是 nofail（不是 nafail） → 建议写成 nofail
+  L1772 X [命令] 挂载选项是 user（不是 uuser） → 建议写成 user
+  L1838 X [错字] Linux 拼写（建议：Linux）
+  L1847 X [命令] 命令名是 arp-scan → 建议写成 arp-scan
+        （还有 3 条错误未列出）
+
+Linux/Linux下用到的快捷键/Chrome快捷键.md  X 2  ! 0  · 0
+  L31   X [错字] “关进次”应为“关键词”（建议：关键词）
+  L52   X [命令] shift 拼写错误 → 建议写成 shift
+
+Linux/Linux下用到的快捷键/NIRI快捷键.md  X 3  ! 0  · 0
+  L23   X [命令] home 拼写错误 → 建议写成 home
+  L50   X [错字] 多了一个 i（建议：在浮动）
+  L51   X [错字] “于”应为“与”（建议：浮动与平铺）
+
+Linux/Linux下用到的快捷键/网易云快捷键.md  OK 没有发现问题
+
+Linux/Linux问题记录.md  OK 没有发现问题
+
+Linux/文件传输类命令.md  OK 没有发现问题
+
+MarkDown语法学习.md  X 1  ! 0  · 0
+  L202  X [命令] 域名拼写错误：baiudu 应为 baidu → 建议写成 baidu
+
+README.md  OK 没有发现问题
+
+配电自动化D5000学习.md  X 3  ! 0  · 0
+  L103  X [口令] 这里像是明文口令：密码R0ck9 —— 建议改成“见密码本”或直接删掉
+  L136  X [口令] 这里像是明文口令：密码R0ck9 —— 建议改成“见密码本”或直接删掉
+  L238  X [命令] 命令用了全角字符，复制到终端会报错 → 建议写成 ntpdate -u alsdfes1
+
+============================================================
+检查文件：12 个    错误 26    警告 0    提示 0
+建议先修错误项，尤其是命令拼写和失效的图片/链接。

@@ -1,0 +1,136 @@
+
+Git.md  X 2  ! 2  · 6
+  L55   · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L82   · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L185  X [命令] git commit 和 -m 之间少了空格，命令会执行失败 → 建议写成 git commit -m "说明"
+  L423  · [行尾] 行尾只有 1 个空格；Markdown 强制换行需要末尾 2 个空格
+  L428  · [行尾] 行尾超过 2 个空格
+  L477  ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L497  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L519  ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L523  X [命令] --stat 中间不能有空格 → 建议写成 --stat
+  L533  · [空行] 文件末尾有 31 个空行
+
+Git问题记录.md  OK 没有发现问题
+
+Linux/Fd-find插件使用.md  X 0  ! 3  · 1
+  L17   ! [命令] fd-find 在 Ubuntu/Debian 下的命令名是 fdfind → 建议写成 fdfind
+  L17   · [行尾] 行尾超过 2 个空格
+  L25   ! [命令] fd-find 在 Ubuntu/Debian 下的命令名是 fdfind → 建议写成 fdfind
+  L27   ! [命令] fd-find 在 Ubuntu/Debian 下的命令名是 fdfind → 建议写成 fdfind
+
+Linux/Linux.md  X 18  ! 7  · 66
+  L53   X [错字] Linux 拼写（建议：Linux）
+  L77   X [错字] Linux 拼写（建议：Linux）
+  L86   X [错字] Linux 拼写（建议：Linux）
+  L106  · [行尾] 行尾只有 1 个空格；Markdown 强制换行需要末尾 2 个空格
+  L112  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L137  X [错字] Linux 拼写（建议：Linux）
+  L143  X [错字] Linux 拼写（建议：Linux）
+  L151  · [代码块] 未知的代码块语言标记：权限结构的类型
+  L170  · [代码块] 未知的代码块语言标记：权限结构的权限
+  L181  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L193  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L199  · [重复标题] 和 1 行的标题重复：目录
+  L201  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L209  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L259  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L283  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L296  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L318  ! [标题层级] 从 3 级直接跳到 5 级，中间少了一级
+  L337  X [错字] “无力内存”应为“物理内存”（建议：物理内存）
+  L341  ! [标题层级] 从 1 级直接跳到 3 级，中间少了一级
+  L433  · [行尾] 行尾只有 1 个空格；Markdown 强制换行需要末尾 2 个空格
+  L449  X [命令] ctrl 拼写错误 → 建议写成 ctrl
+  L455  X [错字] Linux 拼写（建议：Linux）
+  L510  X [命令] 创建链接用的是 ln，不是 ls → 建议写成 ln -sfn 源 链接名
+  L522  X [错字] 应为“重命名”（建议：mv 重命名）
+  L595  ! [命令] PageUp / PageDown 的写法 → 建议写成 pageup / pagedown
+  L636  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L669  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L721  · [重复标题] 和 294 行的标题重复：常用选项
+  L723  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L754  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L778  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L797  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L843  · [重复标题] 和 634 行的标题重复：可选项
+  L845  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L889  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L902  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L930  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L942  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L951  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L968  · [重复标题] 和 667 行的标题重复：常用可选项
+  L970  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L987  · [重复标题] 和 667 行的标题重复：常用可选项
+  L1147 X [错字] “大小字母”应为“大写字母”（建议：所有大写字母）
+  L1348 ! [命令] PageUp / PageDown 的写法 → 建议写成 pageup / pagedown
+  L1656 ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L1766 X [命令] 挂载选项是 nofail（不是 nafail） → 建议写成 nofail
+  L1772 X [命令] 挂载选项是 user（不是 uuser） → 建议写成 user
+  L1838 X [错字] Linux 拼写（建议：Linux）
+  L1847 X [命令] 命令名是 arp-scan → 建议写成 arp-scan
+  L1851 X [命令] 命令名是 arp-scan → 建议写成 arp-scan
+  L1869 ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L2008 ! [标题层级] 从 1 级直接跳到 3 级，中间少了一级
+  L2116 X [命令] loacl 拼写错误 → 建议写成 /usr/local/
+  L2178 X [命令] niri 配置块是 binds → 建议写成 binds { ... }
+        （还有 36 条提示未列出）
+
+Linux/Linux下用到的快捷键/Chrome快捷键.md  X 2  ! 0  · 0
+  L31   X [错字] “关进次”应为“关键词”（建议：关键词）
+  L52   X [命令] shift 拼写错误 → 建议写成 shift
+
+Linux/Linux下用到的快捷键/NIRI快捷键.md  X 3  ! 0  · 0
+  L23   X [命令] home 拼写错误 → 建议写成 home
+  L50   X [错字] 多了一个 i（建议：在浮动）
+  L51   X [错字] “于”应为“与”（建议：浮动与平铺）
+
+Linux/Linux下用到的快捷键/网易云快捷键.md  X 1  ! 0  · 1
+  L3    · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L4    X [错字] “暂定”应为“暂停”（建议：播放暂停）
+
+Linux/Linux问题记录.md  X 0  ! 0  · 2
+  L24   · [行尾] 行尾只有 1 个空格；Markdown 强制换行需要末尾 2 个空格
+  L61   · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+
+Linux/文件传输类命令.md  X 0  ! 0  · 3
+  L95   · [重复标题] 和 77 行的标题重复：语法
+  L113  · [行尾] 行尾只有 1 个空格；Markdown 强制换行需要末尾 2 个空格
+  L124  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+
+MarkDown语法学习.md  X 1  ! 6  · 3
+  L73   ! [错字] GitHub 警告块写法是 WARNING（建议：[!WARNING]）
+  L79   · [行尾] 行尾只有 1 个空格；Markdown 强制换行需要末尾 2 个空格
+  L83   · [行尾] 行尾只有 1 个空格；Markdown 强制换行需要末尾 2 个空格
+  L182  ! [协议] 外链缺少协议前缀，会被当成相对路径：www.baidu.com → https://www.baidu.com
+  L198  ! [协议] 外链缺少协议前缀，会被当成相对路径：baidu.com → https://baidu.com
+  L200  ! [协议] 外链缺少协议前缀，会被当成相对路径：baidu.com → https://baidu.com
+  L202  X [命令] 域名拼写错误：baiudu 应为 baidu → 建议写成 baidu
+  L202  ! [协议] 外链缺少协议前缀，会被当成相对路径：baiudu.com → https://baiudu.com
+  L273  ! [标题层级] 从 1 级直接跳到 3 级，中间少了一级
+  L327  · [空行] 文件末尾有 39 个空行
+
+README.md  OK 没有发现问题
+
+配电自动化D5000学习.md  X 4  ! 8  · 4
+  L47   · [空行] 连续 5 个空行，可以删掉多余的
+  L52   ! [错字] “节电表”应为“节点表”（建议：节点表）
+  L102  ! [标题层级] 从 2 级直接跳到 4 级，中间少了一级
+  L103  X [口令] 这里像是明文口令：密码R0ck9 —— 建议改成“见密码本”或直接删掉
+  L108  · [空行] 连续 5 个空行，可以删掉多余的
+  L121  ! [错字] 规约里是“部颁”（97 部颁规约）（建议：部颁）
+  L130  ! [错字] “设计到”应为“涉及到”（建议：涉及到）
+  L136  X [口令] 这里像是明文口令：密码R0ck9 —— 建议改成“见密码本”或直接删掉
+  L143  ! [错字] “设计到”应为“涉及到”（建议：涉及到）
+  L193  X [口令] 这一行像是明文口令：R0ck9 —— 建议改成“见密码本”或直接删掉
+  L234  ! [错字] 应为“遥控预置”（建议：遥控预置失败）
+  L238  X [命令] 命令用了全角字符，复制到终端会报错 → 建议写成 ntpdate -u alsdfes1
+  L309  · [代码块] 代码块没有标语言（建议写 bash / git / linux / python 等）
+  L311  ! [全角] 命令行里有全角字符「（」：如果是占位符请用尖括号写清楚，否则复制到终端会报错
+  L313  ! [全角] 命令行里有全角字符「（」：如果是占位符请用尖括号写清楚，否则复制到终端会报错
+  L315  · [空行] 文件末尾有 17 个空行
+
+============================================================
+检查文件：12 个    错误 31    警告 26    提示 86
+建议先修错误项，尤其是命令拼写和失效的图片/链接。

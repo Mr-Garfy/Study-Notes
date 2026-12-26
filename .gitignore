@@ -1,0 +1,11 @@
+# 备份是本地归档, 不进仓库(2026-11-15 起)
+# 原因: 每次备份都是整份工作区的副本, 提交进 git 一次就多一万多行
+Bak/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 草稿写回前的源文件副本(临时回滚用)
+DshExclusive/DSHCode/backups/
